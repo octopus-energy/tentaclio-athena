@@ -23,7 +23,7 @@ classifiers = [
 ]
 dependencies = [
     "tentaclio",
-    "PyAthena==1.10.7",
+    "PyAthena==3.35.4",
 ]
 
 [project.optional-dependencies]
